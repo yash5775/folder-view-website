@@ -34,6 +34,10 @@ export default function Home() {
         <Link href="/terms" style={minimalFooterLinkStyle}>
           Terms & Conditions
         </Link>
+        <span style={minimalFooterDividerStyle}>&bull;</span>
+        <Link href="/contact" style={minimalFooterLinkStyle}>
+          Contact Us
+        </Link>
       </footer>
     </div>
   );
